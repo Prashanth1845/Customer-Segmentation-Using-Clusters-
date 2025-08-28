@@ -1,1 +1,1 @@
-# Customer-Segmentation-Using-Clusters-
+# customer_segmentation_using-clustering
